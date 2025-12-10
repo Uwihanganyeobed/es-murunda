@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Es Murunda - School Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>Es Murunda</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#history" class="nav-link">History</a></li>
+                <li><a href="#science" class="nav-link">Science & Lab</a></li>
+                <li><a href="#newlook" class="nav-link">New Look</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Es Murunda</h1>
+            <p class="hero-subtitle">Excellence in Education, Building Tomorrow's Leaders</p>
+            <a href="#history" class="cta-button">Explore Our Story</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- School History Section -->
+    <section id="history" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our History</h2>
+                <p class="section-subtitle">Discover how Es Murunda began its journey of educational excellence</p>
+            </div>
+            <div class="history-content">
+                <div class="history-text">
+                    <h3>The Beginning</h3>
+                    <p>Es Murunda School was founded with a vision to provide quality education and nurture young minds. From humble beginnings, our institution has grown into a beacon of learning, committed to shaping the future of our students through dedication, innovation, and excellence.</p>
+                    <p>Our journey started with a small group of passionate educators who believed in the transformative power of education. Over the years, we have expanded our facilities, enhanced our curriculum, and built a community that values knowledge, character, and achievement.</p>
+                </div>
+                <div class="gallery-container">
+                    <div class="gallery-folder">
+                        <div class="folder-header">
+                            <h3>School Starting</h3>
+                            <span class="folder-count">19 Photos</span>
+                        </div>
+                        <div class="gallery-grid" id="historyGallery">
+                            <!-- Images will be loaded dynamically -->
+                        </div>
+                        <button class="view-more-btn" onclick="openGallery('history')">View All Photos</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science & Lab Section -->
+    <section id="science" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Science & Laboratory</h2>
+                <p class="section-subtitle">State-of-the-art facilities for hands-on learning and scientific discovery</p>
+            </div>
+            <div class="science-content">
+                <div class="gallery-container">
+                    <div class="gallery-folder">
+                        <div class="folder-header">
+                            <h3>Science & Lab Facilities</h3>
+                            <span class="folder-count">4 Photos</span>
+                        </div>
+                        <div class="gallery-grid" id="scienceGallery">
+                            <!-- Images will be loaded dynamically -->
+                        </div>
+                        <button class="view-more-btn" onclick="openGallery('science')">View All Photos</button>
+                    </div>
+                </div>
+                <div class="science-text">
+                    <h3>Modern Laboratory Facilities</h3>
+                    <p>Our science laboratories are equipped with modern equipment and resources that enable students to explore, experiment, and discover. We believe in learning by doing, and our lab facilities provide the perfect environment for hands-on scientific exploration.</p>
+                    <ul class="features-list">
+                        <li>Fully equipped chemistry and physics labs</li>
+                        <li>Modern scientific instruments and equipment</li>
+                        <li>Safe and secure learning environment</li>
+                        <li>Experienced laboratory technicians</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Look Section -->
+    <section id="newlook" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Look</h2>
+                <p class="section-subtitle">Witness the transformation and modernization of our school facilities</p>
+            </div>
+            <div class="newlook-content">
+                <div class="newlook-text">
+                    <h3>Transforming Education</h3>
+                    <p>Es Murunda has undergone a remarkable transformation, embracing modern architecture and innovative learning spaces. Our new facilities reflect our commitment to providing the best possible environment for education and growth.</p>
+                    <p>From renovated classrooms to new recreational areas, every aspect of our school has been designed with students' needs in mind. We continue to invest in our infrastructure to ensure that our students have access to world-class facilities.</p>
+                </div>
+                <div class="gallery-container">
+                    <div class="gallery-folder">
+                        <div class="folder-header">
+                            <h3>School Transformation</h3>
+                            <span class="folder-count">60 Photos</span>
+                        </div>
+                        <div class="gallery-grid" id="newlookGallery">
+                            <!-- Images will be loaded dynamically -->
+                        </div>
+                        <button class="view-more-btn" onclick="openGallery('newlook')">View All Photos</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with Es Murunda School</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>Es Murunda School<br>Education District</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@esmurunda.edu</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p>+250 XXX XXX XXX</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Es Murunda School. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-nav">
+                <button class="lightbox-prev" onclick="changeImage(-1)">&#10094;</button>
+                <button class="lightbox-next" onclick="changeImage(1)">&#10095;</button>
+            </div>
+            <div class="lightbox-counter">
+                <span id="current-img">1</span> / <span id="total-imgs">1</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
